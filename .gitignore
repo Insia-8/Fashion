@@ -1,0 +1,18 @@
+# Environments & Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+.vscode/
+dist/
+
+# Large model weights, local database & user uploads
+weights/
+uploads/
+crops/
+*.db
+*.sqlite
+*.pt
+*.pth
+*.onnx
+.env
