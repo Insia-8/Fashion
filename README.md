@@ -64,7 +64,6 @@ External:  RapidAPI (shopping)  •  wttr.in (weather)  •  Colab T4 + ngrok (V
 
 ## Project Structure
 
-> Adjust to match your actual repository layout.
 
 ```
 .
@@ -199,12 +198,4 @@ Thanks to Dr. H. Shaheen for supervision and guidance.
 
 This project was built for academic purposes. Because VITON-HD is non-commercial, the try-on component must not be used commercially.
 
-## Screenshots
 
-<!-- Add images to docs/ and uncomment, e.g.:
-![Dashboard](docs/dashboard.png)
-![Wardrobe](docs/wardrobe.png)
-![Outfit Generator](docs/outfits.png)
-![Shop](docs/shop.png)
-![Virtual Try-On](docs/tryon.png)
--->
